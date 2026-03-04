@@ -1,0 +1,59 @@
+/**
+ * 
+ */
+package Demo1234;
+
+import java.util.InputMismatchException;
+import java.util.Scanner;
+
+/**
+ * 
+ */
+public class Demo {
+
+	/**
+	 * @param args
+	 */
+	public static void main(String[] args) {
+		Scanner input = new Scanner(System.in);
+		@SuppressWarnings("removal")
+		Comparable hey = new Integer(10);
+		
+		//this doesn't work because hey pointer type is the  comparable interface 
+		//basically the complier says hey hey is supossed to use comparable methods
+		//because hey isn't the the object it points to the object and all the complier knows 
+		//is hey points to somthing comparable they don't know its a integer 
+		
+		//This right here fixs the problem because me is a pointer to any object thats a 
+		//a Integer once agaian me IS NOT THE OBJECT IT SELF its a pointer so since we know 
+		//hey points to Integer we can cast it to a Integer so we know can call intValue 
+		//because we know the object that me is pointing to is a Integer
+		Integer me = (Integer)hey;
+		Double uu= new Double(10.10);
+		uu.intValue();
+		me.intValue();
+		
+		Number dez = me;
+		dez.intValue();
+		//*
+		int amount=5;
+		String star="*";
+		
+		for(int stary=0;stary<amount;stary++) {
+			
+			for(int iration=0;stary>=iration;iration++) {
+				
+				System.out.print(star);
+				
+			}
+			
+			System.out.println();
+			
+		}
+		
+		
+		
+		
+	}
+
+}

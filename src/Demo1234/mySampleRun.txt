@@ -1,0 +1,548 @@
+Programmer:        Harrison
+Course:            COSC 311,  Winter '26 
+Project:           1
+Due date:          2-16-26
+
+
+===== Student Manager Menu =====
+1: Make a random-access file
+2: Display a random-access file
+3: Build the index
+4: Display the index
+5: Retrieve a record
+6: Modify a record
+7: Add a record
+8: Delete a record
+9: Exit
+Enter your choice: 2
+Enter the Name of your Random Access File: 
+DBS
+Make Random Access file first:
+
+===== Student Manager Menu =====
+1: Make a random-access file
+2: Display a random-access file
+3: Build the index
+4: Display the index
+5: Retrieve a record
+6: Modify a record
+7: Add a record
+8: Delete a record
+9: Exit
+Enter your choice: 5
+Build index first!
+
+===== Student Manager Menu =====
+1: Make a random-access file
+2: Display a random-access file
+3: Build the index
+4: Display the index
+5: Retrieve a record
+6: Modify a record
+7: Add a record
+8: Delete a record
+9: Exit
+Enter your choice: 1
+Enter an input file name: 
+student.txt
+student.txt  (No such file or directory)
+
+===== Student Manager Menu =====
+1: Make a random-access file
+2: Display a random-access file
+3: Build the index
+4: Display the index
+5: Retrieve a record
+6: Modify a record
+7: Add a record
+8: Delete a record
+9: Exit
+Enter your choice: 1
+Enter an input file name: 
+students.txt
+Enter name for output File: DBS
+Random-access file created/opened successfully!
+
+===== Student Manager Menu =====
+1: Make a random-access file
+2: Display a random-access file
+3: Build the index
+4: Display the index
+5: Retrieve a record
+6: Modify a record
+7: Add a record
+8: Delete a record
+9: Exit
+Enter your choice: 2
+Enter the Name of your Random Access File: 
+DBS
+Tom                 Wiely               1234      3.76      
+Mike                Johnson             1111      2.78      
+Alex                Shafer              3333      4.0       
+Nancy               Koffman             4444      3.56      
+Karen               Thomson             2222      3.2       
+Enter N (for next 5 records), A (for all remaining records), M(for main
+menu):n
+Sara                Dorthy              9999      1.79      
+Adam                Nelson              7777      2.7       
+Kate                Peterson            6666      3.5       
+Carla               Howard              3325      3.9       
+Ben                 Jones               5555      2.42      
+Enter N (for next 5 records), A (for all remaining records), M(for main
+menu):a
+Dan                 Fuhr                1156      3.97      
+Enter N (for next 5 records), A (for all remaining records), M(for main
+menu):m
+
+===== Student Manager Menu =====
+1: Make a random-access file
+2: Display a random-access file
+3: Build the index
+4: Display the index
+5: Retrieve a record
+6: Modify a record
+7: Add a record
+8: Delete a record
+9: Exit
+Enter your choice: 3
+Give me the name of the RAF: 
+DBS
+Index is built successfully: 
+
+===== Student Manager Menu =====
+1: Make a random-access file
+2: Display a random-access file
+3: Build the index
+4: Display the index
+5: Retrieve a record
+6: Modify a record
+7: Add a record
+8: Delete a record
+9: Exit
+Enter your choice: 4
+Enter the starting ID or -1 for the entire index: 
+-1
+(1111,1)
+(1156,10)
+(1234,0)
+(2222,4)
+(3325,8)
+(3333,2)
+(4444,3)
+(5555,9)
+(6666,7)
+(7777,6)
+(9999,5)
+
+===== Student Manager Menu =====
+1: Make a random-access file
+2: Display a random-access file
+3: Build the index
+4: Display the index
+5: Retrieve a record
+6: Modify a record
+7: Add a record
+8: Delete a record
+9: Exit
+Enter your choice: 4
+Enter the starting ID or -1 for the entire index: 
+2223
+2223 is a invalid ID
+
+===== Student Manager Menu =====
+1: Make a random-access file
+2: Display a random-access file
+3: Build the index
+4: Display the index
+5: Retrieve a record
+6: Modify a record
+7: Add a record
+8: Delete a record
+9: Exit
+Enter your choice: 4
+Enter the starting ID or -1 for the entire index: 
+2222
+Displaying index...
+(2222,4)
+(1111,1)
+(1156,10)
+(1234,0)
+(3325,8)
+(3333,2)
+(4444,3)
+(5555,9)
+(6666,7)
+(7777,6)
+(9999,5)
+
+===== Student Manager Menu =====
+1: Make a random-access file
+2: Display a random-access file
+3: Build the index
+4: Display the index
+5: Retrieve a record
+6: Modify a record
+7: Add a record
+8: Delete a record
+9: Exit
+Enter your choice: 5
+Enter student ID number:
+1234
+Tom                 Wiely               1234      3.76      
+Retrieving record...
+
+===== Student Manager Menu =====
+1: Make a random-access file
+2: Display a random-access file
+3: Build the index
+4: Display the index
+5: Retrieve a record
+6: Modify a record
+7: Add a record
+8: Delete a record
+9: Exit
+Enter your choice: 1156
+Invaild choice
+
+===== Student Manager Menu =====
+1: Make a random-access file
+2: Display a random-access file
+3: Build the index
+4: Display the index
+5: Retrieve a record
+6: Modify a record
+7: Add a record
+8: Delete a record
+9: Exit
+Enter your choice: 5
+Enter student ID number:
+1156
+Dan                 Fuhr                1156      3.97      
+Retrieving record...
+
+===== Student Manager Menu =====
+1: Make a random-access file
+2: Display a random-access file
+3: Build the index
+4: Display the index
+5: Retrieve a record
+6: Modify a record
+7: Add a record
+8: Delete a record
+9: Exit
+Enter your choice: 5
+Enter student ID number:
+1156
+Dan                 Fuhr                1156      3.97      
+Retrieving record...
+
+===== Student Manager Menu =====
+1: Make a random-access file
+2: Display a random-access file
+3: Build the index
+4: Display the index
+5: Retrieve a record
+6: Modify a record
+7: Add a record
+8: Delete a record
+9: Exit
+Enter your choice: 5
+Enter student ID number:
+9988
+9988 Is a invaild ID
+Retrieving record...
+
+===== Student Manager Menu =====
+1: Make a random-access file
+2: Display a random-access file
+3: Build the index
+4: Display the index
+5: Retrieve a record
+6: Modify a record
+7: Add a record
+8: Delete a record
+9: Exit
+Enter your choice: 7
+Enter first name: 
+Me
+Enter last name: 
+Me
+Enter ID: 
+9988
+Enter GPA: 
+10.0
+
+===== Student Manager Menu =====
+1: Make a random-access file
+2: Display a random-access file
+3: Build the index
+4: Display the index
+5: Retrieve a record
+6: Modify a record
+7: Add a record
+8: Delete a record
+9: Exit
+Enter your choice: 2
+Enter the Name of your Random Access File: 
+DBS
+Tom                 Wiely               1234      3.76      
+Mike                Johnson             1111      2.78      
+Alex                Shafer              3333      4.0       
+Nancy               Koffman             4444      3.56      
+Karen               Thomson             2222      3.2       
+Enter N (for next 5 records), A (for all remaining records), M(for main
+menu):a
+Sara                Dorthy              9999      1.79      
+Adam                Nelson              7777      2.7       
+Kate                Peterson            6666      3.5       
+Carla               Howard              3325      3.9       
+Ben                 Jones               5555      2.42      
+Dan                 Fuhr                1156      3.97      
+Me                  Me                  9988      10.0      
+Enter N (for next 5 records), A (for all remaining records), M(for main
+menu):m
+
+===== Student Manager Menu =====
+1: Make a random-access file
+2: Display a random-access file
+3: Build the index
+4: Display the index
+5: Retrieve a record
+6: Modify a record
+7: Add a record
+8: Delete a record
+9: Exit
+Enter your choice: 4
+Enter the starting ID or -1 for the entire index: 
+-1
+(1111,1)
+(1156,10)
+(1234,0)
+(2222,4)
+(3325,8)
+(3333,2)
+(4444,3)
+(5555,9)
+(6666,7)
+(7777,6)
+(9988,11)
+(9999,5)
+
+===== Student Manager Menu =====
+1: Make a random-access file
+2: Display a random-access file
+3: Build the index
+4: Display the index
+5: Retrieve a record
+6: Modify a record
+7: Add a record
+8: Delete a record
+9: Exit
+Enter your choice: 5
+Enter student ID number:
+9988
+Me                  Me                  9988      10.0      
+Retrieving record...
+
+===== Student Manager Menu =====
+1: Make a random-access file
+2: Display a random-access file
+3: Build the index
+4: Display the index
+5: Retrieve a record
+6: Modify a record
+7: Add a record
+8: Delete a record
+9: Exit
+Enter your choice: 8
+Enter record ID to delete: 
+1255
+ID is invaild 
+
+===== Student Manager Menu =====
+1: Make a random-access file
+2: Display a random-access file
+3: Build the index
+4: Display the index
+5: Retrieve a record
+6: Modify a record
+7: Add a record
+8: Delete a record
+9: Exit
+Enter your choice: 8
+Enter record ID to delete: 
+1234
+1234 has been deleted
+
+===== Student Manager Menu =====
+1: Make a random-access file
+2: Display a random-access file
+3: Build the index
+4: Display the index
+5: Retrieve a record
+6: Modify a record
+7: Add a record
+8: Delete a record
+9: Exit
+Enter your choice: DBS
+Invaild choice
+
+===== Student Manager Menu =====
+1: Make a random-access file
+2: Display a random-access file
+3: Build the index
+4: Display the index
+5: Retrieve a record
+6: Modify a record
+7: Add a record
+8: Delete a record
+9: Exit
+Enter your choice: 2
+Enter the Name of your Random Access File: 
+DBS
+Mike                Johnson             1111      2.78      
+Alex                Shafer              3333      4.0       
+Nancy               Koffman             4444      3.56      
+Karen               Thomson             2222      3.2       
+Enter N (for next 5 records), A (for all remaining records), M(for main
+menu):m
+
+===== Student Manager Menu =====
+1: Make a random-access file
+2: Display a random-access file
+3: Build the index
+4: Display the index
+5: Retrieve a record
+6: Modify a record
+7: Add a record
+8: Delete a record
+9: Exit
+Enter your choice: 2
+Enter the Name of your Random Access File: 
+DBS
+Mike                Johnson             1111      2.78      
+Alex                Shafer              3333      4.0       
+Nancy               Koffman             4444      3.56      
+Karen               Thomson             2222      3.2       
+Enter N (for next 5 records), A (for all remaining records), M(for main
+menu):a
+Sara                Dorthy              9999      1.79      
+Adam                Nelson              7777      2.7       
+Kate                Peterson            6666      3.5       
+Carla               Howard              3325      3.9       
+Ben                 Jones               5555      2.42      
+Dan                 Fuhr                1156      3.97      
+Me                  Me                  9988      10.0      
+Enter N (for next 5 records), A (for all remaining records), M(for main
+menu):m
+
+===== Student Manager Menu =====
+1: Make a random-access file
+2: Display a random-access file
+3: Build the index
+4: Display the index
+5: Retrieve a record
+6: Modify a record
+7: Add a record
+8: Delete a record
+9: Exit
+Enter your choice: 4
+Enter the starting ID or -1 for the entire index: 
+-1
+(1111,1)
+(1156,10)
+(2222,4)
+(3325,8)
+(3333,2)
+(4444,3)
+(5555,9)
+(6666,7)
+(7777,6)
+(9988,11)
+(9999,5)
+
+===== Student Manager Menu =====
+1: Make a random-access file
+2: Display a random-access file
+3: Build the index
+4: Display the index
+5: Retrieve a record
+6: Modify a record
+7: Add a record
+8: Delete a record
+9: Exit
+Enter your choice: 5
+Enter student ID number:
+1234
+1234 Is a invaild ID
+Retrieving record...
+
+===== Student Manager Menu =====
+1: Make a random-access file
+2: Display a random-access file
+3: Build the index
+4: Display the index
+5: Retrieve a record
+6: Modify a record
+7: Add a record
+8: Delete a record
+9: Exit
+Enter your choice: 7
+Enter first name: 
+Tom
+Enter last name: 
+Jackson
+Enter ID: 
+2222
+Enter GPA: 
+0.0
+No  dupliciate ID allowed 
+
+===== Student Manager Menu =====
+1: Make a random-access file
+2: Display a random-access file
+3: Build the index
+4: Display the index
+5: Retrieve a record
+6: Modify a record
+7: Add a record
+8: Delete a record
+9: Exit
+Enter your choice: 2
+Enter the Name of your Random Access File: 
+DBS
+Mike                Johnson             1111      2.78      
+Alex                Shafer              3333      4.0       
+Nancy               Koffman             4444      3.56      
+Karen               Thomson             2222      3.2       
+Enter N (for next 5 records), A (for all remaining records), M(for main
+menu):a
+Sara                Dorthy              9999      1.79      
+Adam                Nelson              7777      2.7       
+Kate                Peterson            6666      3.5       
+Carla               Howard              3325      3.9       
+Ben                 Jones               5555      2.42      
+Dan                 Fuhr                1156      3.97      
+Me                  Me                  9988      10.0      
+Enter N (for next 5 records), A (for all remaining records), M(for main
+menu):m
+
+===== Student Manager Menu =====
+1: Make a random-access file
+2: Display a random-access file
+3: Build the index
+4: Display the index
+5: Retrieve a record
+6: Modify a record
+7: Add a record
+8: Delete a record
+9: Exit
+Enter your choice: 9
+Exiting program. Goodbye!
+
+
+
+
+
+
+

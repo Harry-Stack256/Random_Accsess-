@@ -1,0 +1,159 @@
+package Demo1234;
+
+import java.io.File;
+import java.io.IOException;
+import java.io.InputStream;
+import java.io.RandomAccessFile;
+import java.util.Scanner;
+
+import project_info.demo012126.demo012126.src.demo012126.Student;
+
+public class Main {
+	 private static final int RECSIZE = 92;
+	static RandomAccessFile raf = null; // Your random-access file reference
+	static Scanner sc = new Scanner(System.in);
+	static File file;
+	static Scanner TextFile;
+	
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+		
+	        boolean running = true;
+
+	        while (running) {
+	            System.out.println("\n===== Student Manager Menu =====");
+	            System.out.println("1: Make a random-access file");
+	            System.out.println("2: Display a random-access file");
+	            System.out.println("3: Build the index");
+	            System.out.println("4: Display the index");
+	            System.out.println("5: Retrieve a record");
+	            System.out.println("6: Modify a record");
+	            System.out.println("7: Add a record");
+	            System.out.println("8: Delete a record");
+	            System.out.println("9: Exit");
+	            System.out.print("Enter your choice: ");
+
+	            int choice = sc.nextInt();
+	            sc.nextLine(); // consume leftover newline
+
+	            switch (choice) {
+	                case 1:
+	                	System.out.println("Give me a File");
+	            		String fileName = sc.nextLine().trim();
+	            		InputStream in = File_12.class.getResourceAsStream(fileName);
+	            		
+	            		
+	            		 if(in==null) {
+		                    	System.out.println("No such file or directory exsit");
+		                    	//if student doesn't exsit we restart the loop
+		                    	continue;
+		                    	}
+	            		
+	            		
+	            		
+	                    System.out.print("Enter name for output File ");
+	                    String filename = sc.nextLine().trim();
+	                    if(filename.isEmpty()) {
+	                    	System.out.println("empty String bud");
+	                    	continue;
+	                    }
+	                    try {
+	                    	TextFile= new Scanner(in);
+	                    	
+	                    	
+	                        raf = new RandomAccessFile(filename, "rw");
+	                        build();
+	                        System.out.println("Random-access file created/opened successfully!");
+	                    } catch (IOException e) {
+	                        System.out.println("Error creating file: " + e.getMessage());
+	                    }
+	                    break;
+
+	                case 2:
+	                    if (raf != null) {
+	                        System.out.println("Displaying random-access file records...");
+	                        // TODO: call your method to read/display students here
+	                    } else {
+	                        System.out.println("Create the Random Access File First");
+	                    }
+	                    break;
+
+	                case 3:
+	                    System.out.println("Building index...");
+	                    // TODO: call your method to build index
+	                    break;
+
+	                case 4:
+	                    System.out.println("Displaying index...");
+	                    // TODO: call your method to display index
+	                    break;
+
+	                case 5:
+	                    System.out.print("Enter record ID to retrieve: ");
+	                    int retrieveId = sc.nextInt();
+	                    sc.nextLine();
+	                    System.out.println("Retrieving record...");
+	                    // TODO: call your method to retrieve student by ID
+	                    break;
+
+	                case 6:
+	                    System.out.print("Enter record ID to modify: ");
+	                    int modifyId = sc.nextInt();
+	                    sc.nextLine();
+	                    System.out.println("Modifying record...");
+	                    // TODO: call your method to modify student
+	                    break;
+
+	                case 7:
+	                    System.out.println("Adding new record...");
+	                    // TODO: call your method to add a student
+	                    break;
+
+	                case 8:
+	                    System.out.print("Enter record ID to delete: ");
+	                    int deleteId = sc.nextInt();
+	                    sc.nextLine();
+	                    System.out.println("Deleting record...");
+	                    // TODO: call your method to delete student
+	                    break;
+
+	                case 9:
+	                    running = false;
+	                    System.out.println("Exiting program. Goodbye!");
+	                    break;
+
+	                default:
+	                    System.out.println("Invalid choice! Try again.");
+	            }
+	        }
+
+	        try {
+	            if (raf != null) raf.close();
+	        } catch (IOException e) {
+	        	//to be more specific about your Exception to make sure nothing crash
+	            System.out.println("Error closing file: " + e.getMessage());
+	        }
+
+	        sc.close();
+	    }
+	 public static void build ()throws IOException {
+	    	Student student = new Student();
+	    	while (TextFile.hasNext()) {
+	    		student.readFromTextFile(TextFile);
+	    		//System.out.println(student);
+	    		student.writeToFile(raf);	
+	    	}
+	    }
+	
+}
+	
+		
+		
+		
+	
+	
+	
+
+

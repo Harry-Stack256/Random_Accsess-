@@ -1,0 +1,41 @@
+package data_Structure;
+
+public class SinglyLinkedList<T>implements Iterable <T> {
+	
+	private static class Node<T>{
+		
+		private 
+		
+		
+		
+	}
+	
+	private int size;
+	
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
